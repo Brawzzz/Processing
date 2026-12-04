@@ -117,7 +117,6 @@ void settings() {
   art_list.append("./images/lascaux_bull.jpg"); // 7
   art_list.append("./images/Lascaux_Cheval.jpg"); // 8
   art_list.append("./images/Mona_Lisa.png"); // 9
-  art_list.append("./images/laura-lambda.jpg"); // 10
   
   Mona_Lisa = loadImage(art_list.get(10));
   Mona_Lisa.loadPixels();
