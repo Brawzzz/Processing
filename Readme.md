@@ -32,21 +32,19 @@ Sketches that use images (textures, artworks, sprites) expect them in the same f
 ### Mathematics & geometry
 
 
-- **ENCLOSING_POLYGON** - Computational geometry on random point clouds : 
+- **enclosing_polugons** - Computational geometry on random point clouds : 
     - `convex_hull` builds the convex hull 
     - `min_circle_circum_triangle` finds the minimal enclosing circle and a circumscribed triangle.
 
-- **MULTIPLE** - Animated "times table on a circle" : points on a circle are connected to their multiples, producing cardioid-like patterns as the factor varies.
+- **Multiple** - Animated "times table on a circle" : points on a circle are connected to their multiples, producing cardioid-like patterns as the factor varies.
 
 - **PI** - Monte Carlo estimation of π by randomly throwing points into a square and counting those that land inside the inscribed circle.
 
-- **PRIME_NUMBER** - Visualizes prime numbers by highlighting them on a grid of numbered cells.
+- **prime_numbers** - Visualizes prime numbers by highlighting them on a grid of numbered cells.
 
-- **Racine_n_ieme** - Plots the n-th roots of unity in the complex plane, drawn on the unit circle as a regular polygon.
+- **RacineN** - Plots the n-th roots of unity in the complex plane, drawn on the unit circle as a regular polygon.
 
-- **SUITEs_FONCTIONs** - Plots sequences of functions (such as *fₙ(x) = 1/nˣ*) to visualize how they converge.
-
-- **Spirale_de_Fibonacci** - Draws the Fibonacci (golden) spiral built from successive squares.
+- **SuitesFonctions** - Plots sequences of functions (such as *fₙ(x) = 1/nˣ*) to visualize how they converge.
 
 - **STAR_STYLE** - String-art style "star" made by connecting graduated points along the X and Y axes with straight lines.
 
@@ -54,6 +52,8 @@ Sketches that use images (textures, artworks, sprites) expect them in the same f
 ### Fractals (`FRACTAL/`)
 
 - **Arbre** - Recursive fractal tree whose branching angle can be animated or adjusted with the mouse.
+
+- **Fibonacci** - Draws the Fibonacci (golden) spiral built from successive squares.
 
 - **Flocon** - Snowflake grown by diffusion-limited aggregation, with six-fold symmetry.
 
@@ -85,9 +85,9 @@ Sketches that use images (textures, artworks, sprites) expect them in the same f
 
 ### Physics & simulation
 
-- **DOUBLE_PENDULUM** - Simulation of the chaotic motion of a double pendulum from its equations of motion.
+- **double_pendulum** - Simulation of the chaotic motion of a double pendulum from its equations of motion.
 
-- **Tir Balistique** - Computes and draws the ballistic trajectory needed to hit a target from a given launch speed.
+- **TirBalistique** - Computes and draws the ballistic trajectory needed to hit a target from a given launch speed.
 
 - **Wave** - Animated sine wave made of moving dots.
 
@@ -96,14 +96,14 @@ Sketches that use images (textures, artworks, sprites) expect them in the same f
 
 - **La_Terre** - Textured 3D Earth and Sun spheres rendered in P3D.
 
-- **Systeme solaire** - 3D solar system with textured planets orbiting the Sun (`Systeme_solaire`) and an Earth-Sun-Moon model (`Terre_Soleil`).
+- **SystemeSolaire** - 3D solar system with textured planets orbiting the Sun (`Systeme_solaire`) and an Earth-Sun-Moon model (`Terre_Soleil`).
 
 
 ### Generative art & effects
 
 - **Neige** - Particle system of falling, fading snowflakes.
 
-- **bug_art** - Generative "rain" artwork made of random vertical streaks.
+- **bugArt** - Generative "rain" artwork made of random vertical streaks.
 
 
 ### Games
