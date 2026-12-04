@@ -37,7 +37,7 @@ boolean locked     = false;
 StringList art_list = new StringList();
 String image;
 
-String art_file = "C:/YA TROP DE CHOSE/PROCESSING/VORONOI/VORONIZING_ART/ART/";
+String art_file = "./ART/";
 
 //======================================
 void errase_points(PVector p , color c){
@@ -107,17 +107,17 @@ void setup(){
 //============================================================================//
 void settings() {
   
-  art_list.append("Mona_Lisa.jpg"); // 0
-  art_list.append("Grande_Vague.jpg"); // 1
-  art_list.append("Le_Voyageur.jpg"); // 2
-  art_list.append("La_Liberté_guidant_le_peuple.jpg"); // 3
-  art_list.append("croco.jpg"); // 4
-  art_list.append("Daft_Punk_RAM.jpg"); // 5
-  art_list.append("Daft_Punk_Discovery.png"); // 6
-  art_list.append("lascaux_bull.jpg"); // 7
-  art_list.append("Lascaux_Cheval.jpg"); // 8
-  art_list.append("Mona_Lisa.png"); // 9
-  art_list.append("laura-lambda.jpg"); // 10
+  art_list.append("./images/Mona_Lisa.jpg"); // 0
+  art_list.append("./images/Grande_Vague.jpg"); // 1
+  art_list.append("./images/Le_Voyageur.jpg"); // 2
+  art_list.append("./images/La_Liberté_guidant_le_peuple.jpg"); // 3
+  art_list.append("./images/croco.jpg"); // 4
+  art_list.append("./images/Daft_Punk_RAM.jpg"); // 5
+  art_list.append("./images/Daft_Punk_Discovery.png"); // 6
+  art_list.append("./images/lascaux_bull.jpg"); // 7
+  art_list.append("./images/Lascaux_Cheval.jpg"); // 8
+  art_list.append("./images/Mona_Lisa.png"); // 9
+  art_list.append("./images/laura-lambda.jpg"); // 10
   
   Mona_Lisa = loadImage(art_list.get(10));
   Mona_Lisa.loadPixels();
